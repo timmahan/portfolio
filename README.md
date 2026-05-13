@@ -2,4 +2,4 @@
 
 Portfolio website for Timothy Mahan.
 
-Custom domain target: `timothymahan.com`
+Published with GitHub Pages from the `main` branch.
